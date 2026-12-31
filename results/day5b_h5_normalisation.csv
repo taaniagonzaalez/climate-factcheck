@@ -1,0 +1,5 @@
+input,claims,retrieval_hit,accuracy,macro_f1,extra_sec_per_claim
+Original claim,308,0.559,0.49,0.434,0.0
+Raw post,308,0.46,0.484,0.418,0.0
+Rule-cleaned post,308,0.474,0.497,0.441,0.0
+LLM-normalised post,308,0.502,0.526,0.454,1.65

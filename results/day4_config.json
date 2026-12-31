@@ -1,0 +1,14 @@
+{
+  "pool": 500,
+  "k": 10,
+  "tau": 0.8,
+  "tau_gold": 0.0,
+  "cascade_threshold": 0.8,
+  "llm": "qwen3:8b",
+  "llm_claims": 308,
+  "share_to_llm": 0.295,
+  "retrieval_sec_per_claim": 0.57,
+  "verdict_sec_per_pair": 0.0106,
+  "llm_sec_per_pair": 0.777,
+  "seed": 42
+}

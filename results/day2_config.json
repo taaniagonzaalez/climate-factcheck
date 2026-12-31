@@ -1,0 +1,10 @@
+{
+  "retriever": "BM25 over title + sentence",
+  "reranker_base": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "reranker_finetuned": "models/reranker-ft",
+  "pool": 500,
+  "train_examples": 9666,
+  "train_minutes": 1.8,
+  "device": "mps",
+  "seed": 42
+}

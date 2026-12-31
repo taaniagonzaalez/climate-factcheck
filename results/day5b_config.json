@@ -1,0 +1,23 @@
+{
+  "llm": "qwen3:8b",
+  "generator": "gemma3:4b",
+  "test_claims": 308,
+  "dev_claims": 60,
+  "nonclaims_test": 100,
+  "zero_shot_model": "cross-encoder/nli-roberta-base",
+  "zero_shot_cutoff": 0.65,
+  "llm_sec_per_call": {
+    "posts_test": 1.15,
+    "posts_dev": 1.46,
+    "nonclaims_dev": 2.89,
+    "nonclaims_test": 1.99,
+    "normalised_test": 1.65,
+    "detection_test": 0.68
+  },
+  "manual_check_of_12": {
+    "posts_kept_meaning": 8,
+    "normalised_kept_meaning": 6,
+    "nonclaims_really_empty": 11,
+    "checked_by": "an AI assistant (Claude), not by hand"
+  }
+}

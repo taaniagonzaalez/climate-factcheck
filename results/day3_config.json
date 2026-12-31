@@ -1,0 +1,10 @@
+{
+  "verdict_base": "cross-encoder/nli-roberta-base",
+  "verdict_finetuned": "models/verdict-ft",
+  "train_pairs": 5370,
+  "train_minutes": 4.7,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "device": "mps",
+  "seed": 42
+}

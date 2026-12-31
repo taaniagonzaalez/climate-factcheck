@@ -1,0 +1,18 @@
+# Packages the project imports, at the versions installed in .venv (from pip freeze).
+#
+# pyarrow is used by pandas to read the .parquet files and is deliberately not listed:
+# streamlit 1.69.0 requires pyarrow < 27, while .venv has pyarrow 27.0.0, so pinning both
+# would make this file impossible to install. In a new environment pip picks pyarrow 26.0.1.
+# See "Environment note" in README.md before running pip install in the existing .venv.
+
+bm25s==0.3.17
+numpy==2.5.5
+ollama==0.6.5
+pandas==3.1.2
+PyStemmer==3.2.1
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+streamlit==1.69.0
+torch==2.16.0
+tqdm==4.70.2
+transformers==5.27.1

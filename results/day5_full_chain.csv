@@ -1,0 +1,4 @@
+detector,claims_kept,accuracy_on_kept,effective_accuracy,noise_processed,sec_per_post
+No detector,1.0,0.455,0.455,100 of 100,2.07
+Small zero-shot model,0.782,0.456,0.357,51 of 100,1.49
+LLM,0.935,0.465,0.435,2 of 100,2.03

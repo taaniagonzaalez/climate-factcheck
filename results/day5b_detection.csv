@@ -1,0 +1,4 @@
+detector,posts,precision,recall,f1,claims_dropped,nonclaims_let_through,ms_per_post
+Let everything through,408,0.755,1.0,0.86,0,100,0.0
+Small zero-shot model,408,0.792,0.864,0.826,42,70,6.2
+LLM,408,1.0,0.909,0.952,28,0,679.3

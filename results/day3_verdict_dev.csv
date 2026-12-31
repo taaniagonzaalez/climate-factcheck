@@ -1,0 +1,4 @@
+system,accuracy,macro_f1,f1_SUPPORTS,f1_REFUTES,f1_NOT_ENOUGH_INFO,ms_per_pair
+Always NEI,0.655,0.264,0.0,0.0,0.791,
+NLI off-the-shelf,0.61,0.442,0.192,0.389,0.746,5.6
+NLI fine-tuned,0.692,0.575,0.525,0.414,0.785,5.2
